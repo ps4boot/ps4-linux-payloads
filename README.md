@@ -1,14 +1,14 @@
-# ![PS4](https://img.shields.io/badge/-PS4-003791?style=flat&logo=PlayStation) Linux Payloads for FW 5.05 - 12.02
+# ![PS4](https://img.shields.io/badge/-PS4-003791?style=flat&logo=PlayStation) Linux Payloads for FW 5.05 - 12.52
 (Southbridge: Aeolia & Belize(2) & Baikal)
+
+
+
+▶️ **Official PS4-Linux Github**  https://github.com/ps4-linux
+
 
 **Linux-Payloads** kexec for PlayStation 4.
 
-The host with precompiled Linux payloads only works with GoldHEN v2.4b18.5/v2.4b18.6 BinLoader. Just open the web browser and cache the host—it will also work offline too.
-https://ps4boot.github.io [▶️ click](https://www.youtube.com/watch?v=T3rXMWw6nIM)
 
-you’ll find Linux payloads for your firmware, along with some extra payloads. The rest are already included in GoldHEN.
-
- 
 # Supported Firmwares
 
 *   FW 5.05 ✅
